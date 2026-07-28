@@ -1,0 +1,16 @@
+node_modules
+dist
+dist-ssr
+.DS_Store
+*.local
+.env*
+.claude/settings.local.json
+coverage
+*.log
+.vite
+.next/
+.vinext/
+out/
+.wrangler/
+.vercel
+*.tsbuildinfo
